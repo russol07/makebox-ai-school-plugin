@@ -36,6 +36,10 @@
     "ukrainian",
     "makebox"
   ],
+  "displayName": "MakeBox AI School",
   "icon": "./.claude-plugin/icon.png",
-  "privacyPolicyUrl": "https://school.makebox.ai/privacy"
+  "privacyPolicyUrl": "https://school.makebox.ai/privacy",
+  "termsOfServiceUrl": "https://school.makebox.ai/terms",
+  "supportUrl": "https://school.makebox.ai/support",
+  "documentationUrl": "https://school.makebox.ai/support"
 }
