@@ -36,6 +36,6 @@
     "ukrainian",
     "makebox"
   ],
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://school.makebox.ai/privacy"
 }
