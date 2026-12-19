@@ -1,0 +1,17 @@
+{
+  "name": "makebox-ai-school",
+  "owner": {
+    "name": "MakeBox AI",
+    "email": "sales@makebox.ai",
+    "url": "https://school.makebox.ai"
+  },
+  "description": "MakeBox AI School plugin: an MCP App for learning to build with AI.",
+  "plugins": [
+    {
+      "name": "makebox-ai-school",
+      "source": "./",
+      "description": "MakeBox AI School as an MCP App: a personal learning path, practical lessons on AI assistants, agents, Codex, Claude Code, MCP and SaaS, project scaffolding and requests to a human teacher.",
+      "version": "1.0.0"
+    }
+  ]
+}

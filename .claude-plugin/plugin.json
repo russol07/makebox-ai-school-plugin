@@ -1,0 +1,42 @@
+{
+  "name": "makebox-ai-school",
+  "version": "1.0.0",
+  "description": "MakeBox AI School as an MCP App: a personal learning path, practical lessons on AI assistants, agents, Codex, Claude Code, MCP and SaaS, project scaffolding and requests to a human teacher.",
+  "author": {
+    "name": "MakeBox AI",
+    "email": "sales@makebox.ai",
+    "url": "https://school.makebox.ai"
+  },
+  "homepage": "https://school.makebox.ai",
+  "repository": "https://github.com/russol07/makebox-ai-school-plugin",
+  "license": "LicenseRef-MakeBox-Proprietary",
+  "keywords": [
+    "ai school",
+    "learn ai",
+    "ai course",
+    "codex",
+    "claude code",
+    "chatgpt",
+    "mcp",
+    "mcp app",
+    "mcp server",
+    "ai agents",
+    "prompt engineering",
+    "automation",
+    "saas",
+    "no-code",
+    "vibe coding",
+    "ai tutor",
+    "mentor",
+    "online course",
+    "beginners",
+    "project setup",
+    "agents.md",
+    "learning path",
+    "education",
+    "ukrainian",
+    "makebox"
+  ],
+  "displayName": "MakeBox AI School",
+  "privacyPolicyUrl": "https://school.makebox.ai/privacy"
+}

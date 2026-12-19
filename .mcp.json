@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "makebox-ai-school": {
+      "type": "http",
+      "url": "https://school.makebox.ai/mcp"
+    }
+  }
+}
