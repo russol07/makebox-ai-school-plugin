@@ -1,7 +1,7 @@
 {
   "name": "makebox-ai-school",
   "version": "1.0.0",
-  "description": "MakeBox AI School as an MCP App: a personal learning path and practical lessons on AI assistants, agents, Codex, coding agents, MCP and SaaS, with project scaffolding, reviewed answers and requests to a human teacher.",
+  "description": "AI School by MakeBox as an MCP App: a personal learning path and practical lessons on AI assistants, agents, Codex, coding agents, MCP and SaaS, with project scaffolding, reviewed answers and requests to a human teacher.",
   "author": {
     "name": "MakeBox AI",
     "email": "sales@makebox.ai",
@@ -36,7 +36,7 @@
     "ukrainian",
     "makebox"
   ],
-  "displayName": "MakeBox AI School",
+  "displayName": "AI School by MakeBox",
   "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://school.makebox.ai/privacy",
   "termsOfServiceUrl": "https://school.makebox.ai/terms",

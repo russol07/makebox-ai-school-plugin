@@ -1,6 +1,6 @@
 ---
 name: project-starter
-description: Help a learner start their own AI project with a Markdown project structure and copyable prompts from MakeBox AI School. Use when the learner wants to set up a project folder, write AGENTS.md or CLAUDE.md, or needs a prompt for project instructions or connecting a server.
+description: Help a learner start their own AI project with a Markdown project structure and copyable prompts from AI School by MakeBox. Use when the learner wants to set up a project folder, write AGENTS.md or CLAUDE.md, or needs a prompt for project instructions or connecting a server.
 ---
 
 # Project starter

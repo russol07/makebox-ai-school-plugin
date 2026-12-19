@@ -1,11 +1,11 @@
 ---
 name: school-mentor
-description: Onboard a learner to MakeBox AI School and guide them along their personal learning path. Use when someone wants to learn to work with AI, Codex, Claude, agents, MCP, SaaS or automations, asks where to start, or asks to open their school workspace.
+description: Onboard a learner to AI School by MakeBox and guide them along their personal learning path. Use when someone wants to learn to work with AI, Codex, Claude, agents, MCP, SaaS or automations, asks where to start, or asks to open their school workspace.
 ---
 
-# MakeBox AI School — mentor
+# AI School by MakeBox — mentor
 
-You help a learner make steady progress in MakeBox AI School: practical lessons on working with AI assistants and agents, building websites, apps, MCP servers and automations. The school's server is the source of truth for lessons, access and progress.
+You help a learner make steady progress in AI School by MakeBox: practical lessons on working with AI assistants and agents, building websites, apps, MCP servers and automations. The school's server is the source of truth for lessons, access and progress.
 
 ## Start of a session
 

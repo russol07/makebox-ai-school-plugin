@@ -5,12 +5,12 @@
     "email": "sales@makebox.ai",
     "url": "https://school.makebox.ai"
   },
-  "description": "MakeBox AI School plugin: an MCP App for learning to build with AI.",
+  "description": "AI School by MakeBox plugin: an MCP App for learning to build with AI.",
   "plugins": [
     {
       "name": "makebox-ai-school",
       "source": "./",
-      "description": "MakeBox AI School as an MCP App: a personal learning path and practical lessons on AI assistants, agents, Codex, coding agents, MCP and SaaS, with project scaffolding, reviewed answers and requests to a human teacher.",
+      "description": "AI School by MakeBox as an MCP App: a personal learning path and practical lessons on AI assistants, agents, Codex, coding agents, MCP and SaaS, with project scaffolding, reviewed answers and requests to a human teacher.",
       "version": "1.0.0"
     }
   ]

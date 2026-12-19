@@ -1,6 +1,6 @@
 ---
 name: mentor-requests
-description: Prepare, open, follow up and close a learner's requests to the MakeBox AI School teacher. Use when the learner wants to ask the human teacher a question, check replies, add details to a request or mark it solved.
+description: Prepare, open, follow up and close a learner's requests to the AI School by MakeBox teacher. Use when the learner wants to ask the human teacher a question, check replies, add details to a request or mark it solved.
 ---
 
 # Requests to the teacher

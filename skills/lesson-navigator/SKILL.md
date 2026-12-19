@@ -1,6 +1,6 @@
 ---
 name: lesson-navigator
-description: Find, open and work through MakeBox AI School lessons, then record completion after the learner confirms. Use when the learner asks for a lesson, the next step, an exercise or to mark a lesson done.
+description: Find, open and work through AI School by MakeBox lessons, then record completion after the learner confirms. Use when the learner asks for a lesson, the next step, an exercise or to mark a lesson done.
 ---
 
 # Lesson navigator

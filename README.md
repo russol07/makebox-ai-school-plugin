@@ -1,10 +1,10 @@
-# MakeBox AI School
+# AI School by MakeBox
 
-Learn to build with AI inside ChatGPT, Claude or Codex. MakeBox AI School is an **MCP App**: it opens your school workspace in the chat, builds a personal learning path from your goal and level, and walks you through practical lessons — AI assistants and agents, Codex and Claude Code, MCP servers and plugins, websites and SaaS, automations and brand visibility in AI search. Every lesson ends with a result you build yourself and a way to check it.
+Learn to build with AI inside ChatGPT, Claude or Codex. AI School by MakeBox is an **MCP App**: it opens your school workspace in the chat, builds a personal learning path from your goal and level, and walks you through practical lessons — AI assistants and agents, Codex and Claude Code, MCP servers and plugins, websites and SaaS, automations and brand visibility in AI search. Every lesson ends with a result you build yourself and a way to check it.
 
 ## What's inside
 
-- **Remote MCP App** — `https://school.makebox.ai/mcp`, OAuth sign-in with your MakeBox AI School account. Your access and progress are the same as on [school.makebox.ai](https://school.makebox.ai).
+- **Remote MCP App** — `https://school.makebox.ai/mcp`, OAuth sign-in with your AI School by MakeBox account. Your access and progress are the same as on [school.makebox.ai](https://school.makebox.ai).
 - **Skills** — `school-mentor` (onboarding and learning path), `lesson-navigator` (lessons, exercises, completion), `project-starter` (Markdown project structure, copyable prompts), `mentor-requests` (questions to the human teacher).
 - **Agent** — `school-mentor`, a patient guide for step-by-step sessions.
 
@@ -26,11 +26,11 @@ What the tools can change: read tools never change data. open_ticket and add_tic
 
 ## Install
 
-- **ChatGPT / Codex:** find *MakeBox AI School* in the plugin directory and connect it, then sign in.
+- **ChatGPT / Codex:** find *AI School by MakeBox* in the plugin directory and connect it, then sign in.
 - **Claude Code:** `/plugin marketplace add russol07/makebox-ai-school-plugin`, then `/plugin install makebox-ai-school@makebox-ai-school`.
 - **Any MCP client:** add a remote server `https://school.makebox.ai/mcp` (Streamable HTTP, OAuth).
 
-Try: *"Open MakeBox AI School and suggest where I should start."*
+Try: *"Open AI School by MakeBox and suggest where I should start."*
 
 ## Privacy and safety
 
