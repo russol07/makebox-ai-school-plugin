@@ -10,7 +10,7 @@
     {
       "name": "makebox-ai-school",
       "source": "./",
-      "description": "MakeBox AI School as an MCP App: a personal learning path, practical lessons on AI assistants, agents, Codex, Claude Code, MCP and SaaS, project scaffolding and requests to a human teacher.",
+      "description": "MakeBox AI School as an MCP App: a personal learning path and practical lessons on AI assistants, agents, Codex, coding agents, MCP and SaaS, with project scaffolding, reviewed answers and requests to a human teacher.",
       "version": "1.0.0"
     }
   ]

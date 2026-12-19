@@ -17,7 +17,7 @@ description: Prepare, open, follow up and close a learner's requests to the Make
 2. Remind them to remove passwords, keys and personal data of other people.
 3. Show the final title and message and wait for the learner's explicit approval.
 4. Call `open_ticket` with a fresh UUID as `requestId`. If the call fails and you retry the same text, reuse the same UUID so it is not created twice.
-5. Tell the learner the request was sent and that the teacher replies during business days; do not promise a time.
+5. Tell the learner the request was sent and that the teacher usually replies within 2–3 business days (US Eastern Time).
 
 ## Follow up and close
 

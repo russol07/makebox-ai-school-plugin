@@ -22,6 +22,8 @@ Learn to build with AI inside ChatGPT, Claude or Codex. MakeBox AI School is an 
 | `build_project_architecture` | Saves a Markdown project plan in your workspace | yes (your workspace) |
 | `open_ticket`, `add_ticket_message`, `close_ticket` | Requests to the teacher, after you approve the text | yes (your requests) |
 
+What the tools can change: read tools never change data. open_ticket and add_ticket_message send a written message to a human teacher, only after you approve the text; open_ticket counts toward the learner's monthly request allowance. All other write tools change only the signed-in learner's own profile, language, appearance, lesson progress and saved project plan. Nothing is deleted.
+
 ## Install
 
 - **ChatGPT / Codex:** find *MakeBox AI School* in the plugin directory and connect it, then sign in.
